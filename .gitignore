@@ -1,0 +1,42 @@
+# Sequencing data
+
+data/raw/
+  
+  data/trimmed/
+  
+  data/processed/
+  
+  reference/
+  
+  alignment/
+  
+  # Large bioinformatics files
+  
+  *.fastq
+
+*.fastq.gz
+
+*.bam
+
+*.bai
+
+*.sam
+
+# RStudio
+
+.Rhistory
+
+.RData
+
+.Rproj.user/
+  
+  # Python
+  
+  __pycache__/
+  
+  .venv/
+  
+  # macOS
+  
+  .DS_Store
+
